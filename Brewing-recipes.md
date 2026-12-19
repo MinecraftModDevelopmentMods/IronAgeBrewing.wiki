@@ -32,5 +32,7 @@ A **wash** is an intermediate ingredient. Move it to the pot still by barrel or 
 ## What else can I make?
 
 - Turn vodka into [Apple Schnapps or Chocolate Liqueur](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Infusions-and-liqueurs) by putting it back in the foudre with flavourings.
-- For mead, grape wine, gin and more, see [HarvestCraft recipes](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/HarvestCraft-recipes).
+- Brew Mead with **32 Filled Honeycombs** from Biomes O' Plenty or use **64 Natura barley** for Ale. See [Biomes O' Plenty and Natura recipes](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Biomes-O-Plenty-and-Natura-recipes) for spiced mead, fruit wines and more.
+- For another source of honey, plus grape wine and gin, see [HarvestCraft recipes](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/HarvestCraft-recipes).
+- Bottle your finished drinks and [sell them to an innkeeper](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Inn-signs-and-innkeepers#sell-your-drinks).
 - If your modpack changes a recipe, click the foudre's right-hand dial with JEI installed to see its current ingredients.

@@ -2,9 +2,11 @@
 
 # Iron Age Brewing
 
-**Minecraft 1.10.2 · Forge · Iron Age Brewing 0.1.0.110021**
+**Minecraft 1.10.2 · Forge · Iron Age Brewing 0.1.2.110021**
 
 A wheat field can supply both the ale on your tavern tables and the whisky ageing in your cellar. Start with a foudre, a large wooden cask that turns water and crops into a batch of drink.
+
+Ready to open for business? [Hang an inn sign and hire a villager](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Inn-signs-and-innkeepers) to buy your drinks. If you have Biomes O' Plenty or Natura, try [lavender mead, barley ale or blackberry wine](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Biomes-O-Plenty-and-Natura-recipes).
 
 ## Your first batch
 
@@ -24,6 +26,8 @@ A wheat field can supply both the ale on your tavern tables and the whisky agein
 | Find out when a wine reaches Vintage | [Ageing and storage](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Ageing-and-storage) |
 | Make schnapps, liqueurs or eggnog | [Infusions and liqueurs](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Infusions-and-liqueurs) |
 | Pour drinks for friends at a table | [Bottles and drinkware](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Bottles-and-drinkware) |
+| Hire an innkeeper and sell drinks for emeralds | [Inn signs and innkeepers](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Inn-signs-and-innkeepers) |
+| Brew with Filled Honeycombs, Wild Rice or Natura berries | [Biomes O' Plenty and Natura recipes](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Biomes-O-Plenty-and-Natura-recipes) |
 | Use honey, grapes, barley and spices | [HarvestCraft recipes](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/HarvestCraft-recipes) |
 | Connect a pump or automate transfers | [Pipes and automation](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Pipes-and-automation) |
 | Change brewing speed or customise a modpack | [Configuration and CraftTweaker](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Configuration-and-CraftTweaker) |
@@ -32,6 +36,6 @@ If a button is greyed out or a batch seems stuck, see [Troubleshooting](https://
 
 ## What to install
 
-Install Iron Age Brewing with [Iron Age Furniture 0.5.0.110021](https://www.curseforge.com/minecraft/mc-mods/ironagefurniture/files/10405572) and [Skys Furniture Core 0.1.0.110021](https://www.curseforge.com/minecraft/mc-mods/skysfurniturecore/files/10394577) on the client and server.
+Install Iron Age Brewing with [Iron Age Furniture](https://www.curseforge.com/minecraft/mc-mods/ironagefurniture/files) (any `0.5.x.110021` release) and [Skys Furniture Core 0.1.0.110021](https://www.curseforge.com/minecraft/mc-mods/skysfurniturecore/files/10394577) on the client and server.
 
 **Just Enough Items (JEI)** is optional. It shows the recipes available in your pack, including changes made by add-ons and scripts. In the foudre, click the right-hand process dial. In the still, click the central gauge.

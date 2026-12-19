@@ -9,6 +9,10 @@ A **glass bottle holds 250 mB**. That gives you two full tankards of ale, or fou
 
 You can fill drinkware directly at an open cask too. If the last splash in the bottle won't pour, check the volume. There must be enough for a full measure.
 
+## Sell a batch
+
+Hover over a filled bottle or glass to see its **Innkeeper value**. Take several drinks to an [innkeeper](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Inn-signs-and-innkeepers#sell-your-drinks) and put them in the appraisal slots together. The keeper pays in whole emeralds for the lot and returns your empty bottles and drinkware.
+
 ## Crafting patterns
 
 Each line represents a row in the crafting grid. **X** means one of the chosen material. A dot is an empty space. For coloured glasses, use stained glass panes of the same colour throughout.

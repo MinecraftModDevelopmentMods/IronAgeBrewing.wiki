@@ -16,11 +16,25 @@ A batch already underway keeps its saved timer. If you want an unfinished brew t
 | Setting in the file | Default | What it changes |
 | --- | --- | --- |
 | `drinkTimeMultiplier` | 10 | Processing time in tenths, from 1 to 1,000 |
-| `drinkValuePercent` | 100 | The value shown for drinks |
+| `drinkValuePercent` | 100 | Scales drink values and the amount innkeepers offer for a sale |
 | `enableDrinkEffects` | true | Whether drinking causes [player effects](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Bottles-and-drinkware) |
 | `recoveryTicks` | 1,200 | Time to recover one serving, in ticks. At 20 ticks per second the default is one minute. |
 
-**Optional wood variants** covers Biomes O' Plenty, Natura, Forestry and Immersive Engineering. The switches are on by default and apply when the corresponding mod is installed. Back up an existing world before disabling woods used in your builds.
+**Optional wood variants** covers Biomes O' Plenty, Natura, Forestry and Immersive Engineering. The switches are on by default and apply when the corresponding mod is installed. Back up an existing world before disabling woods used in your builds. These switches leave [brewing ingredients from Biomes O' Plenty and Natura](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Biomes-O-Plenty-and-Natura-recipes) available.
+
+## Inns
+
+Open **Inns** in the mod configuration or find the `inns` section in `config/ironagebrewing.cfg`. The [Hanging Inn Sign](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Inn-signs-and-innkeepers) marks the centre of each inn.
+
+| Setting | Default | What it changes |
+| --- | --- | --- |
+| `enableInnkeepers` | true | Turn this off to keep signs as decorations and end existing appointments. |
+| `minecraftComesAlive` | true | Allow adult Minecraft Comes Alive villagers to work as innkeepers. Turn this off to use only vanilla villagers. |
+| `horizontalRadius` | 16 | Trading distance east, west, north and south of the sign, from 4 to 64 blocks. |
+| `verticalRadius` | 8 | Trading distance above and below the sign, from 2 to 32 blocks. |
+| `dailyPurse` | 32 | Emeralds each inn can spend per Minecraft day, from 1 to 256. |
+
+Raise `dailyPurse` if an inn runs out of emeralds too early. Raise `drinkValuePercent` under **Brewing and drink values** if you want each delivery to earn more. The first changes the budget and the second changes the price.
 
 ## Custom recipes for modpacks
 

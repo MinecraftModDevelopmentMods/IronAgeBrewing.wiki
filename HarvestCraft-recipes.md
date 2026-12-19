@@ -4,6 +4,8 @@ For each brew below, start with **128,000 mB of water** in the [foudre](https://
 
 ## Honey and fruit
 
+If you also grow crops from Biomes O' Plenty or Natura, try [mixing ingredients from different mods](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Biomes-O-Plenty-and-Natura-recipes#combining-crops-with-pams-harvestcraft). For example, 32 HarvestCraft honey and 8 Biomes O' Plenty Lavender make Metheglin.
+
 For your first **Mead**, add 32 honey or 32 honeycombs, then seal the foudre for 40 minutes at the default speed. For a fruit mead, add the fruit **before** sealing. Check the name in the open foudre to see what you'll make.
 
 | Ingredients | Brew | Distil into |
@@ -37,6 +39,8 @@ Each of these takes 20 minutes at normal speed. Barley also works in place of wh
 ## Gin, rum and other spirits
 
 These take 30 minutes in the foudre. Transfer the wash or mash to the [pot still](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/The-pot-still) by barrel or pipe.
+
+Use **HarvestCraft barley** for the two barley recipes below. Natura barley works for ale and stout, but these gin recipes call for Pam's crop.
 
 | Ingredients | In the foudre | In the still |
 | --- | --- | --- |

@@ -23,6 +23,10 @@ An infusion keeps the volume you put in. One 250 mB bottle of vodka makes one bo
 
 For a cream recipe, put the **milk bucket in an ingredient slot**. The drink goes in the tank. Open the foudre between stages, check the new recipe name and seal it again.
 
+## Biomes O' Plenty and Natura
+
+Infuse vodka with **16 peaches and 16 sugar** for Peach Schnapps, or try **16 Natura raspberries and 16 sugar** for Raspberry Liqueur. For Honey Whisky Liqueur, add **16 Filled Honeycombs** to whisky. Each takes 40 minutes. See [the full fruit table](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Biomes-O-Plenty-and-Natura-recipes#fruit-recipes) for the other flavours.
+
 ## More flavours with HarvestCraft
 
 With [Pam's HarvestCraft and the furniture add-on](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/HarvestCraft-recipes), try rum with coffee beans, vodka with lemons or whisky with honey. A fruit liqueur and a fruit brandy take different routes. Infuse vodka with fruit and sugar for a liqueur, or brew the fruit into wine and distil it for a brandy.

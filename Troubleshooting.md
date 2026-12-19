@@ -10,7 +10,23 @@ For an [infusion](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/
 
 ## I can't make mead
 
-Vanilla 1.10.2 has no honey. For the standard recipe, install both Pam's HarvestCraft and the [furniture add-on](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/HarvestCraft-recipes). Your pack may also supply a [CraftTweaker recipe](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Configuration-and-CraftTweaker). Check the foudre recipes in JEI.
+Start with **128,000 mB of water**. In Brewing 0.1.2.110021 you can use **32 Filled Honeycombs** from [Biomes O' Plenty](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Biomes-O-Plenty-and-Natura-recipes#mead-and-spiced-mead) or **32 honey or honeycombs** from [Pam's HarvestCraft with the furniture add-on](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/HarvestCraft-recipes). Vanilla Minecraft 1.10.2 and Natura alone have no honey for this recipe. Check JEI if your pack supplies a [custom recipe](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Configuration-and-CraftTweaker).
+
+## I can't find or edit the inn sign
+
+Search Creative for **inn sign**. The item is called **Hanging Inn Sign** and first appears in Iron Age Brewing 0.1.2.110021. You can also [craft it from a sign, iron and planks](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Inn-signs-and-innkeepers#craft-and-hang-the-sign).
+
+Only the player who placed the sign can manage it. Use the same player account and **sneak-right-click with an empty hand** to edit it. A normal right-click on a staffed sign dismisses the innkeeper.
+
+## The sign can't find a villager
+
+Bring an available adult close to the sign. Children, villagers already trading and villagers working at another inn won't take the job. For Minecraft Comes Alive, choose an awake adult and check the [Inns settings](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Configuration-and-CraftTweaker#inns). If the sign always opens the text editor, check that innkeepers are enabled and that you're standing upright.
+
+## My innkeeper won't trade
+
+Right-click the **villager** while they're awake. Stand within eight blocks of them and make sure you're both inside the inn's boundaries. By default that means within 16 blocks of the sign in each horizontal direction and eight vertically.
+
+If **Sell lot** is greyed out, compare the offer with the emeralds left today. Add more drinks to reach one whole emerald, or split a large delivery to fit the budget. The [innkeeper guide](https://github.com/MinecraftModDevelopmentMods/IronAgeBrewing/wiki/Inn-signs-and-innkeepers#sell-your-drinks) shows the trade window.
 
 ## Fill does nothing
 
